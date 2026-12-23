@@ -17,12 +17,12 @@ pipeline{
     }
     stage('3.Build and docker image'){
       steps{
-        bat "docker build -t ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} ."
+        bat ""C:\Users\STUDENT\AppData\Local\Programs\DockerDesktop\resources\bin\docker.exe" build -t ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} ."
       }
     }
     stage('4.push docker image'){
       steps{
-        bat "docker push ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}"
+        bat ""C:\Users\STUDENT\AppData\Local\Programs\DockerDesktop\resources\bin\docker.exe" push ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}"
       }
     }
   }
