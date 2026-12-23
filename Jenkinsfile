@@ -28,7 +28,7 @@ pipeline{
   }
   post{
     success{
-      echo 'pipeline successful! ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} is available in both local and docker'
+      echo 'pipeline successful! %REGISTRY%/%IMAGE_NAME%:%BUILD_NUMBER% is available in both local and docker'
     }
   }
 }
