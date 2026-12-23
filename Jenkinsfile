@@ -1,7 +1,7 @@
 pipeline{
   agent any
   environment{
-    REGISTRY="localhost:7000"
+    REGISTRY="localhost:8000"
     IMAGE_NAME="abh-app"
   }
   stages{
