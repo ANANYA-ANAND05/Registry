@@ -17,7 +17,7 @@ pipeline{
     }
     stage('3.Build and docker image'){
       steps{
-        bat '"C:/Users/STUDENT/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" build -t ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} .'
+        bat '"C:/Users/STUDENT/AppData/Local/Programs/DockerDesktop/resources/bin/docker.exe" build -t %REGISTRY%/%IMAGE_NAME%:%BUILD_NUMBER% .'
       }
     }
     stage('4.push docker image'){
